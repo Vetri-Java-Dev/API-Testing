@@ -3,14 +3,7 @@
 <suite name="Suite">
   <test thread-count="5" name="Test">
     <classes>
-      <class name="com.tests.ApiValidationTest"/>
-      <class name="com.tests.GetPostTest"/>
-      <class name="com.tests.UpdateUserTest"/>
-      <class name="com.tests.DeletePostTest"/>
-      <class name="com.tests.GetUserTest"/>
-      <class name="com.tests.UpdatePostPartialTest"/>
-      <class name="com.tests.UpdatePostTest"/>
-      <class name="com.tests.CreateUserTest"/>
+      <class name="com.insomniaTests.InsomniaTestReplacements"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
